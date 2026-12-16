@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Base application theme. -->
+    <style name="Theme.DevToolRemote" parent="Theme.Material3.Dark.NoActionBar">
+        <!-- Customize your theme here. -->
+        <item name="colorPrimary">@color/primary_accent</item>
+        <item name="colorSurface">@color/surface_dark</item>
+        <item name="colorBackground">@color/bg_dark</item>
+        <item name="colorOnBackground">@color/text_primary</item>
+    </style>
+</resources>

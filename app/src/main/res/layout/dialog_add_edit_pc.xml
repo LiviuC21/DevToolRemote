@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<layout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+
+    <data>
+        <!-- Define any variables here if needed -->
+    </data>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp"
+        android:background="@color/dialog_background">
+
+        <com.google.android.material.textfield.TextInputLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:boxBackgroundMode="outline"
+            app:boxStrokeColor="@color/dialog_stroke"
+            app:boxStrokeWidth="1dp"
+            app:hintTextColor="@color/dialog_hint"
+            app:shapeAppearance="@style/ShapeAppearance.Material3.SmallComponent"
+            app:shapeAppearanceOverlay="@style/ShapeAppearanceOverlay.Material3.Dialog.Rounded">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/pc_name"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="PC Name"
+                android:textColor="@color/dialog_text"
+                android:inputType="text" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <com.google.android.material.textfield.TextInputLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            app:boxBackgroundMode="outline"
+            app:boxStrokeColor="@color/dialog_stroke"
+            app:boxStrokeWidth="1dp"
+            app:hintTextColor="@color/dialog_hint"
+            app:shapeAppearance="@style/ShapeAppearance.Material3.SmallComponent"
+            app:shapeAppearanceOverlay="@style/ShapeAppearanceOverlay.Material3.Dialog.Rounded">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/tailscale_ip"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Tailscale IP"
+                android:textColor="@color/dialog_text"
+                android:inputType="textUri" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <com.google.android.material.textfield.TextInputLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            app:boxBackgroundMode="outline"
+            app:boxStrokeColor="@color/dialog_stroke"
+            app:boxStrokeWidth="1dp"
+            app:hintTextColor="@color/dialog_hint"
+            app:shapeAppearance="@style/ShapeAppearance.Material3.SmallComponent"
+            app:shapeAppearanceOverlay="@style/ShapeAppearanceOverlay.Material3.Dialog.Rounded">
+
+            <com.google.android.material.textfield.TextInputEditText
+                android:id="@+id/port"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:hint="Port"
+                android:textColor="@color/dialog_text"
+                android:inputType="number"
+                android:text="8765" />
+        </com.google.android.material.textfield.TextInputLayout>
+
+    </LinearLayout>
+</layout>
