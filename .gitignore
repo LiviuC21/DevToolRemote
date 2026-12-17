@@ -16,3 +16,7 @@ venv/
 .autodev_state.json
 .env
 *.pyc
+local.properties
+*.iml
+/app/build/
+captures/
