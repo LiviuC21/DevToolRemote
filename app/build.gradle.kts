@@ -6,6 +6,7 @@ plugins {
 }
 
 android {
+    namespace = "com.devtool.remote"
     compileSdk = 34
 
     defaultConfig {
@@ -31,8 +32,8 @@ android {
     kotlinOptions {
         jvmTarget = "1.8"
     }
-    viewBinding {
-        isEnabled = true
+    buildFeatures {
+        viewBinding = true
     }
 }
 
